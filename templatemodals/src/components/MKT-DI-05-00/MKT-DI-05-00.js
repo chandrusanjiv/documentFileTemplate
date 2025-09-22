@@ -1,48 +1,8 @@
-// import { KBPDFHEADER } from 'components/kbPdfHeader';
-// import '../../../../components/kbPdfHeader/style.scss';
-// import { useEffect } from 'react';
 import "./styles.scss";
-// import { FormatAmountAsINR } from 'utils/appUtils';
 import dayjs from 'dayjs';
-// import { useGeneratePdf } from 'components/UiAutoDownoad';
 
 const MKTDI0500 = (props) => {
-    const { FormatAmountAsINR, termsOption, productData = [1,2], selectedList, header } = props;
-    // const { generatePdfFromDom } = useGeneratePdf();
-
-    // useEffect(() => {
-    //     if (isDownloadPdf) {
-    //         generatePdfFromDom({
-    //             selector: ".printTablePdf",
-    //             fileList: fileList?.map((details) => { return details?.url }),
-    //             fileName: selectedList?.quotationNo || "quotation",
-    //             onComplete: () => {
-    //                 setIsDownLoadPdf(false);
-    //                 setTimeout(() => {
-    //                     if (isApprove?.isOk) {
-    //                         setIsDownLoadPdf(false);
-    //                         setSelectedAction(selectedAction);
-    //                     } else {
-    //                         if (openPreviewDrawer) {
-    //                             setOpenPreviewDrawer(false);
-    //                             setIsDownLoadPdf(false);
-    //                             setSelectedAction(selectedAction);
-    //                         } else {
-    //                             setIsDownLoadPdf(false);
-    //                             setSelectedAction("list");
-    //                             setSelectedList({});
-    //                         }
-    //                         setOpenPreviewDrawer(false);
-    //                     }
-    //                 }, 300);
-    //             },
-    //             onError: (err) => {
-    //                 setIsDownLoadPdf(false);
-    //             },
-    //             isOriginal: isOriginal,
-    //         });
-    //     }
-    // }, [isDownloadPdf, isOriginal, openPreviewDrawer, selectedList]);
+    const { FormatAmountAsINR = () => {}, termsOption, productData = [1, 2], selectedList, header } = props;
 
     const numberToAlphabet = (num) => {
         return String.fromCharCode(65 + num - 1);
@@ -275,7 +235,7 @@ const MKTDI0500 = (props) => {
                         </div>
                         <div style={{ display: "flex", justifyContent: "space-between", width: "80%", margin: "auto", paddingTop: "5px" }}>
                             <div>
-                                <p>“This Quotation is system-generated and does not require a manual signature.”</p>
+                                <p>This Quotation is system-generated and does not require a manual signature.</p>
                             </div>
                         </div>
                     </div>
